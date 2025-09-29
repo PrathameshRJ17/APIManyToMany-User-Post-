@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\APIManytoManyApllication\APIManytoMany.Application.csproj" />
+    <ProjectReference Include="..\APIManytoManysln.Domain\APIManytoManysln.Domain.csproj" />
+    <ProjectReference Include="..\ManytoManysln.Data\ManytoManysln.Data.csproj" />
+  </ItemGroup>
+
+</Project>

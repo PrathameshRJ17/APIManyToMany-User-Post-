@@ -1,0 +1,22 @@
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManyApllication\bin\Debug\net8.0\APIManytoMany.Application.deps.json
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManyApllication\bin\Debug\net8.0\APIManytoMany.Application.dll
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManyApllication\bin\Debug\net8.0\APIManytoMany.Application.pdb
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\APIManytoMany.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\APIManytoMany.Application.AssemblyInfoInputs.cache
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\APIManytoMany.Application.AssemblyInfo.cs
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\APIManytoMany.Application.csproj.CoreCompileInputs.cache
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\APIManytoMany.Application.dll
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\refint\APIManytoMany.Application.dll
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\APIManytoMany.Application.pdb
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\ref\APIManytoMany.Application.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManyApllication\bin\Debug\net8.0\APIManytoMany.Application.deps.json
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManyApllication\bin\Debug\net8.0\APIManytoMany.Application.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManyApllication\bin\Debug\net8.0\APIManytoMany.Application.pdb
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\APIManytoMany.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\APIManytoMany.Application.AssemblyInfoInputs.cache
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\APIManytoMany.Application.AssemblyInfo.cs
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\APIManytoMany.Application.csproj.CoreCompileInputs.cache
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\APIManytoMany.Application.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\refint\APIManytoMany.Application.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\APIManytoMany.Application.pdb
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManyApllication\obj\Debug\net8.0\ref\APIManytoMany.Application.dll

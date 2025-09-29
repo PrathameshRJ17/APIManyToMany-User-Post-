@@ -1,0 +1,22 @@
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\APIManytoManysln.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\APIManytoManysln.Domain.AssemblyInfoInputs.cache
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\APIManytoManysln.Domain.AssemblyInfo.cs
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\APIManytoManysln.Domain.csproj.CoreCompileInputs.cache
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManysln.Domain\bin\Debug\net8.0\APIManytoManysln.Domain.deps.json
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManysln.Domain\bin\Debug\net8.0\APIManytoManysln.Domain.dll
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManysln.Domain\bin\Debug\net8.0\APIManytoManysln.Domain.pdb
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\APIManytoManysln.Domain.dll
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\refint\APIManytoManysln.Domain.dll
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\APIManytoManysln.Domain.pdb
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\ref\APIManytoManysln.Domain.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManysln.Domain\bin\Debug\net8.0\APIManytoManysln.Domain.deps.json
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManysln.Domain\bin\Debug\net8.0\APIManytoManysln.Domain.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManysln.Domain\bin\Debug\net8.0\APIManytoManysln.Domain.pdb
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\APIManytoManysln.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\APIManytoManysln.Domain.AssemblyInfoInputs.cache
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\APIManytoManysln.Domain.AssemblyInfo.cs
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\APIManytoManysln.Domain.csproj.CoreCompileInputs.cache
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\APIManytoManysln.Domain.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\refint\APIManytoManysln.Domain.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\APIManytoManysln.Domain.pdb
+D:\kanini-training\Module_6(API)\APIManyToManysln\APIManytoManysln.Domain\obj\Debug\net8.0\ref\APIManytoManysln.Domain.dll

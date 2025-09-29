@@ -1,0 +1,38 @@
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\ManytoMany.Infrastructure.deps.json
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\ManytoMany.Infrastructure.dll
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\ManytoMany.Infrastructure.pdb
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\APIManytoMany.Application.dll
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\APIManytoManysln.Domain.dll
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\ManytoManysln.Data.dll
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\APIManytoMany.Application.pdb
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\APIManytoManysln.Domain.pdb
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\ManytoManysln.Data.pdb
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMany.Infrastructure.csproj.AssemblyReference.cache
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMany.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMany.Infrastructure.AssemblyInfoInputs.cache
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMany.Infrastructure.AssemblyInfo.cs
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMany.Infrastructure.csproj.CoreCompileInputs.cache
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMa.CAEC9A73.Up2Date
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMany.Infrastructure.dll
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\refint\ManytoMany.Infrastructure.dll
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMany.Infrastructure.pdb
+D:\kanini-training\Module_5(EF core)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ref\ManytoMany.Infrastructure.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\ManytoMany.Infrastructure.deps.json
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\ManytoMany.Infrastructure.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\ManytoMany.Infrastructure.pdb
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\APIManytoMany.Application.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\APIManytoManysln.Domain.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\ManytoManysln.Data.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\APIManytoMany.Application.pdb
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\APIManytoManysln.Domain.pdb
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\bin\Debug\net8.0\ManytoManysln.Data.pdb
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMany.Infrastructure.csproj.AssemblyReference.cache
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMany.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMany.Infrastructure.AssemblyInfoInputs.cache
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMany.Infrastructure.AssemblyInfo.cs
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMany.Infrastructure.csproj.CoreCompileInputs.cache
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMa.CAEC9A73.Up2Date
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMany.Infrastructure.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\refint\ManytoMany.Infrastructure.dll
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ManytoMany.Infrastructure.pdb
+D:\kanini-training\Module_6(API)\APIManyToManysln\ManytoMany.Infrastructure\obj\Debug\net8.0\ref\ManytoMany.Infrastructure.dll

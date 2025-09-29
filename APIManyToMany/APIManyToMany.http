@@ -1,0 +1,6 @@
+@APIManyToMany_HostAddress = http://localhost:5217
+
+GET {{APIManyToMany_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
